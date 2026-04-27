@@ -1,4 +1,4 @@
-# Habit Tracker App 📱
+# Habit Tracker App 
 
 A Flutter mobile application that helps users track daily habits, save progress locally, receive reminders, and stay motivated through quotes fetched from an API.
 
@@ -75,32 +75,6 @@ flutter build apk --release
 # build/app/outputs/flutter-apk/app-release.apk
 ```
 
----
-
-## Teacher Requirements Checklist
-
-| Requirement | Where |
-|---|---|
-| StatelessWidget | `HabitTile`, `_InfoRow`, `HabitTrackerApp` |
-| StatefulWidget | All 5 screens |
-| Row, Column, ListView, Container, Padding | HomeScreen, DetailScreen, QuoteScreen |
-| Responsive UI | `double.infinity`, `Expanded`, `SizedBox` |
-| Form / input field | AddHabitScreen TextField |
-| Snackbar & Dialog | HomeScreen delete dialog, AddHabitScreen snackbar |
-| Navigator.push() / pop() | HomeScreen → all child screens |
-| Data passing between screens | HomeScreen passes `Habit` to DetailScreen |
-| setState() | All StatefulWidget screens |
-| SharedPreferences | StorageService |
-| Save habit name + completion | `StorageService.saveHabits()` |
-| Load on restart | `HomeScreen.initState()` → `_loadHabits()` |
-| Fetch from public API | `QuoteService.fetchQuote()` → quotable.io |
-| Parse JSON | `Quote.fromJson()` |
-| Loading indicator | QuoteScreen CircularProgressIndicator |
-| API error handling | try/catch in QuoteScreen |
-| Local notifications | NotificationService |
-| Notification permissions | `requestNotificationsPermission()` in init |
-
----
 
 ## Use Case Trace (Presentation)
 
